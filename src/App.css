@@ -1,0 +1,164 @@
+
+.home{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image: linear-gradient(to right, #0f0c29, #302b63, #24243e);
+  color: white;
+}
+.container{
+  border: 1px solid;
+  display: flex;
+  width: 65%;
+  height: 80%;
+  border-radius: 10px;
+  padding: 0;
+}
+.sidebar{
+  flex: 1;
+  border-right: 1px solid;
+}
+.chat{
+  flex: 2;
+  padding: 0px 15px;
+  border-radius: 0px 10px 10px 0px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+.navbar{
+  background-color: #24243e;
+  padding: 15px;
+  border-radius: 10px 0px 0px 0px;
+  height: 70px;
+}
+.sidebar{
+  background-color: #28284d;
+  border-radius: 10px 0px 0px 10px
+}
+
+.chats{
+  padding: 5px;
+}
+.userChat{
+  display: flex;
+  align-items: center;
+}
+.userChat img{
+  border-radius: 50%;
+  width: 60px;
+}
+
+.searchForm .inputField{
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  gap: 10px;
+}
+
+.searchForm input{
+  outline: none;
+  /* padding: 10px 15px 0px; */
+  border-bottom: none;
+}
+
+
+/* .chat{
+  flex : 2;
+  background-color: #24243e;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+} */
+.chat{
+  padding: 0px;
+}
+
+.chatInfo{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #42426a;
+  padding: 15px;
+  border-radius: 0px 10px 0px 0px;
+  height: 70px;
+}
+.chatIcon{
+  display: flex;
+  gap : 15px;
+}
+.messages{
+  background-color: #ddddf7;
+  padding: 10px;
+  height: 100%;
+}
+
+.message{
+  color: black;
+}
+
+.input{
+  background-color: #fff;
+  color: black;
+  border-radius: 0px 0px 10px 0px;
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 10px;
+}
+
+.input input {
+  outline: none;
+  padding: 10px 15px 10px 0px;
+  border-bottom: none;
+  width: 100%;
+
+}
+
+.send{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.btn,
+.send .sendBtn{
+  background-color: #42426a;
+  color: #fff;
+}
+
+.message{
+  display: flex;
+}
+.message > img{
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+}
+
+.msgcontent{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  background-color: #ffffff54;
+  padding: 10px;
+  border-radius: 0px 10px 10px 10px;
+  margin-left: 10px;
+  margin-top: 10px;
+}
+.ownerMsg{
+  flex-direction: row-reverse;
+}
+.ownerMsg > .owner{
+  background-color: #42426a4a;
+}
+.owner{
+  border-radius: 10px 0px 10px 10px;
+}
+.msgcontent p{
+  font-size: 14px;
+}
+.msgcontent span{
+  float: right;
+  font-size: 10px;
+}
